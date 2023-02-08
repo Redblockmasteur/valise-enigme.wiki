@@ -2,7 +2,7 @@
 Dans cette section vous trouverez toutes les informations pour réaliser votre propre Valise Bombe
 ## 🧱 Liste des matériaux
 
-### Liste des composants électronique
+### Liste des composants électroniques
     +----+--------------------+----------+--------------------------------------------+
     | n° |        Nom         | Quantité |                    Note                    |
     +----+--------------------+----------+--------------------------------------------+
@@ -21,3 +21,19 @@ Dans cette section vous trouverez toutes les informations pour réaliser votre p
     +----+--------------------+----------+--------------------------------------------+
 
 ### Liste des matériaux pour la réalisation
+Cette section est à adapter au cas par cas
+
+## 🛠️ Outils
+Nécessaires
+* Tournevis cruciforme
+* Tournevis cruciforme petit
+* Fer à souder + essentiel de soudure
+* Pince à sertir
+* Scie à bois
+* Kit de connecteur Dupont à sertir
+* Peinture
+* Colle à bois
+
+Recommandé
+* Traceuse d'impression
+* Découpeuse laser
