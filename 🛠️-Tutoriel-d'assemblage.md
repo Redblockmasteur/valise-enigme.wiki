@@ -1,6 +1,6 @@
 📜 Bienvenue sur le tutoriel de montage de la Valise Bombe
 Dans cette section vous trouverez toutes les informations pour réaliser votre propre Valise Bombe
-## 🧱 Liste des matériaux
+# 🧱 Liste des matériaux
 
 ### Liste des composants électroniques
     +----+--------------------+----------+--------------------------------------------+
@@ -23,7 +23,7 @@ Dans cette section vous trouverez toutes les informations pour réaliser votre p
 ### Liste des matériaux pour la réalisation
 Cette section est à adapter au cas par cas
 
-## 🛠️ Outils
+# 🛠️ Outils
 Nécessaires
 * Tournevis cruciforme
 * Tournevis cruciforme petit
@@ -37,3 +37,13 @@ Nécessaires
 Recommandé
 * Traceuse d'impression
 * Découpeuse laser
+
+# 🏗 Assemblage
+### 1. 📐 Prendre les mesures de la valise
+### 2. 🗺️ Planification de l’emplacement des modules
+### 3. 🪚 Découpe de la planche
+Vous pouvez utiliser les templates pour la découpe
+### 4. 🖌️ Customisation
+C'est le moment de peindre la planche pensez s'y avant qu'il ne soit trop tard 😉
+### 5.🔌Connecter les câbles
+Se référer aux schémas électriques 
