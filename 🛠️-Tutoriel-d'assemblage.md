@@ -1,4 +1,4 @@
-# 📜 Bienvenu sur le tutoriel de montage de la Valise Bombe
+📜 Bienvenue sur le tutoriel de montage de la Valise Bombe
 Dans cette section vous trouverez toutes les informations pour réaliser votre propre Valise Bombe
 ## 🧱 Liste des matériaux
 
