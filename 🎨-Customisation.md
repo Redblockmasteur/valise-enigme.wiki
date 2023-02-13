@@ -42,9 +42,10 @@ const String azimut2 = "068";
 const String azimut3 = "259";
 ```
 
-Dans le fichier `Code Azimut.ino` vous trouverez les fonctions utilisés pour la transmission du code.
-Nous prendrons l'exemple de paris. Il existe donc deux fonctions `paris();` et `shortparis();`. Qui transmettent resptectivement paris 193 et 193. Les deux fonction stokquent la trame a transmettre sous la forme d'un tableau
+Dans le fichier `Code Azimut.ino` vous trouverez les fonctions utilisées pour la transmission du code.
+Nous prendrons l'exemple de paris. Il existe donc deux fonctions `paris();` et `shortparis();`. Qui transmettent resptectivement paris 193 et 193. Les deux fonctions stockent la trame à transmettre sous la forme d'un tableau.
 
 ```c++
 uint32_t PARIS[] = { start, point, tiret, tiret, point, spaceL, point, tiret, spaceL, point, tiret, point, spaceL, point, point, spaceL, point, point, point, spaceL, point, tiret, tiret, tiret, tiret, spaceL, tiret, tiret, tiret, tiret, point, spaceL, point, point, point, tiret, tiret };
-```c++
+//                          |               p              |           a         |             r              |         i          |              s             |                     1                     |                   9                      |                3                  |
+```
